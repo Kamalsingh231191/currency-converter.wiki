@@ -1,5 +1,6 @@
-Welcome to the currency-converter wiki!
+# Welcome to the currency-converter wiki!
 
-This ia a personal project to explore about React | Redux as proof of concept.
+This is a personal project to explore about **React | Redux | Jest**.
+
 
 You can see live demo [HERE](https://my-cur-con.herokuapp.com/)
